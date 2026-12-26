@@ -237,7 +237,7 @@ This project follows the **Data Analysis Lifecycle**, which consists of six main
 
 **Course:** Data Analysis
 
-**Institution:** [Your University / School]
+**Institution:** [Western University TK]
 
 ### References
 
